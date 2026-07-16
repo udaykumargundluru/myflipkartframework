@@ -20,7 +20,7 @@ test.skip('get user test', async ({request})=>
 }
 )
 
-test.only('create user test', async ({request})=>
+test('create user test', async ({request})=>
 {
 
     let userdata={
